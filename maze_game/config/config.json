@@ -1,0 +1,16 @@
+{
+    "grid_size": 10,
+    "initial_health": 3,
+    "initial_score": 0,
+    "obstacle_count": 12,
+    "powerup_spawn_chance": 0.15,
+    "max_powerups_on_map": 3,
+    "player_start_pos": [1, 1],
+    "treasure_pos": [8, 8],
+    "log_level": "INFO",
+    "log_file": "game.log",
+    "plugins_dir": "plugins",
+    "turn_delay": 0.1,
+    "score_multiplier_duration": 8,
+    "health_potion_amount": 1
+}
